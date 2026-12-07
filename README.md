@@ -28,7 +28,10 @@ A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is va
 [Insert LTspice Transfer Characteristics Circuit Diagram Here]
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
 [Insert LTspice Drain Characteristics Circuit Diagram Here]
-5. PROCEDURE
+
+<img width="802" height="427" alt="Screenshot 2026-12-07 181750" src="https://github.com/user-attachments/assets/01f6bbc8-2c59-4ceb-b712-6200219e85ca" />
+
+6. PROCEDURE
 A. Transfer Characteristics
 4.	Connect the MOSFET circuit as per the circuit diagram in LTspice.
 5.	Set the required VGS and VDS values.
@@ -48,26 +51,10 @@ B. Drain Characteristics
 18.	Determine the drain resistance rd from the slope of the drain characteristic.
 6. OBSERVATION
 A. Transfer Characteristics
-S. No.	VGS (V)	VDS (V)	ID (mA)
-1			
-2			
-3			
-4			
-5			
-6			
-7			
-8			
+S. No.	VGS (V)	VDS (V)	ID (mA)		
 Graph: Plot ID vs. VGS for constant VDS.
 B. Drain Characteristics
 S. No.	VDS (V)	VGS (V)	ID (mA)
-1			
-2			
-3			
-4			
-5			
-6			
-7			
-8			
 Repeat the observation for different constant values of VGS.
 Simulation Results
 
@@ -77,16 +64,20 @@ Simulation Results
 
 8. CALCULATIONS
 Transconductance:
-gm = ΔID / ΔVGS
-Therefore,  gm = __________________ S
+gm = ΔID / ΔVG
+
 Drain Resistance:
 rd = ΔVDS / ΔID
-Therefore,  rd = __________________ Ω
-9. RESULT
+
+
+Mark splitup:
+
+<img width="795" height="653" alt="Screenshot 2026-12-07 182027" src="https://github.com/user-attachments/assets/45323036-a161-4170-af10-e65659b7bff2" />
+
+10. RESULT
 Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
-gm = __________________ S
-rd = __________________ Ω
-10. PRECAUTIONS
+    
+11. PRECAUTIONS
 •	Check the MOSFET terminal connections before starting the simulation.
 •	Use appropriate voltage sweep limits.
 •	Keep VDS constant while obtaining transfer characteristics.
