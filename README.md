@@ -4,7 +4,7 @@ To simulate the drain and transfer characteristics of a MOSFET using LTspice sof
 2. APPARATUS / SOFTWARE REQUIRED
 •	PC/Laptop
 •	LTspice simulation software
-•	MOSFET device/model
+•	MOSFET device/model    
 •	DC voltage sources
 •	Voltage/current probes
 3. THEORY
